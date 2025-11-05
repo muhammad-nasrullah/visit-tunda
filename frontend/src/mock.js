@@ -11,7 +11,7 @@ export const aboutData = {
   title: "Tentang Pulau Tunda",
   description: "Pulau Tunda adalah pulau kecil yang terletak di Teluk Banten, Indonesia. Pulau ini terkenal dengan keindahan terumbu karang yang masih alami, air laut yang jernih, dan keanekaragaman hayati laut yang luar biasa. Dengan luas hanya sekitar 30 hektar, Pulau Tunda menawarkan pengalaman wisata bahari yang tak terlupakan.",
   stats: [
-    { label: "Luas Pulau", value: "30 Ha", icon: "island" },
+    { label: "Luas Pulau", value: "300 Ha", icon: "island" },
     { label: "Jarak dari Pantai", value: "3 km", icon: "map" },
     { label: "Spesies Terumbu Karang", value: "50+", icon: "coral" },
     { label: "Kedalaman Diving", value: "5-20m", icon: "dive" }
