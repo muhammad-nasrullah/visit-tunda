@@ -1,10 +1,10 @@
 import React from 'react';
 import { Card, CardContent } from './ui/card';
-import { Island, Map, Waves, Anchor } from 'lucide-react';
+import { Palmtree, Map, Waves, Anchor } from 'lucide-react';
 import { aboutData } from '../mock';
 
 const iconMap = {
-  island: Island,
+  island: Palmtree,
   map: Map,
   coral: Waves,
   dive: Anchor
